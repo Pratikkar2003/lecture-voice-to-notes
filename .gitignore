@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+venv/
+
+recordings/
+uploads/
+output/
+
+.streamlit/
+.env
